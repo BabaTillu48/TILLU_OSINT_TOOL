@@ -1,0 +1,16 @@
+{
+  "mcpServers": {
+    "jetro": {
+      "type": "stdio",
+      "command": "/home/babatillu/.jetro/runtime/node-linux-x64",
+      "args": [
+        "/home/babatillu/.jetro/mcp-server/index.js"
+      ],
+      "env": {
+        "JET_WORKSPACE": "/home/babatillu/Desktop/TILLU_OSINT_TOOL",
+        "JET_API_URL": "https://api.jetro.ai",
+        "PATH": "/home/babatillu/.jetro/runtime:/home/babatillu/.local/bin:/home/babatillu/snap/bin:/home/babatillu/.local/bin:/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin:/usr/games:/usr/local/games:/snap/bin:/snap/bin"
+      }
+    }
+  }
+}

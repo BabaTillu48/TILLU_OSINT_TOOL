@@ -1,0 +1,44 @@
+# Environment variables and API keys
+.env
+.env.local
+*.key
+leakosint_key.txt
+
+# Sensitive data
+system_data/
+keystrokes/
+clipboard/
+screenshots/
+sensitive_patterns.txt
+
+# Logs and temporary files
+logs/
+*.log
+*.tmp
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Projects and data files (optional - comment out if you want to share sample data)
+projects/
+data/
